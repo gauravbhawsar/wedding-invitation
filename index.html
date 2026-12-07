@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5ecd9">
+  <meta name="description" content="A wedding invitation. Join Gaurav and Rutuja for a celebration of love and togetherness.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gaurav &amp; Rutuja | Wedding Invitation">
+  <meta property="og:description" content="Join us for a celebration of love and togetherness.">
+  <title>Gaurav &amp; Rutuja | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="flower-drop-layer" id="flowerDropLayer" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+
+  <div class="entry-screen" id="entryScreen" aria-label="Wedding invitation envelope">
+    <div class="entry-ornament top-left" aria-hidden="true">✥<span>✧</span></div>
+    <div class="entry-ornament top-right" aria-hidden="true">✥<span>✧</span></div>
+    <div class="entry-ornament bottom-left" aria-hidden="true">✥<span>✧</span></div>
+    <div class="entry-ornament bottom-right" aria-hidden="true">✥<span>✧</span></div>
+    <div class="entry-inner">
+      <p class="eyebrow" id="entryInvocation">SHREE GANESHAYA NAMAH</p>
+      <button class="envelope-button" id="openInvitation" type="button" aria-label="Open the wedding invitation" onclick="(function(e){if(window.__openInv){window.__openInv(e);return;}var b=document.getElementById('openInvitation');var s=document.getElementById('entryScreen');if(b)b.classList.add('is-open');if(s){s.classList.add('is-leaving');s.style.pointerEvents='none';setTimeout(function(){if(s&&s.parentNode)s.remove();},1400);}})(event)">
+        <span class="envelope-shadow"></span>
+        <span class="envelope-card-slide" aria-hidden="true">
+          <span class="envelope-card-sheet">
+            <span class="envelope-card-floral-top">✿ ✦ ✿</span>
+            <span class="envelope-card-top">SHREE GANESHAYA NAMAH</span>
+            <span class="envelope-card-couple">Gaurav &amp; Rutuja</span>
+            <span class="envelope-card-divider"><span></span><i>❀</i><span></span></span>
+            <span class="envelope-card-badge">WEDDING CELEBRATIONS</span>
+            <span class="envelope-card-sub">2 January 2027 · Shegaon</span>
+          </span>
+        </span>
+        <span class="envelope-body envelope-cutout-body">
+          <img class="envelope-cutout-img" src="assets/envelope-cutout-clean.png" alt="Ganesha wedding invitation envelope">
+        </span>
+      </button>
+      <p class="tap-label" id="tapLabel">TAP TO OPEN</p>
+      <p class="entry-couple" id="entryCouple">Gaurav &amp; Rutuja</p>
+    </div>
+    <span class="entry-corner-flower flower-corner-a" aria-hidden="true">❀</span>
+    <span class="entry-corner-flower flower-corner-b" aria-hidden="true">❀</span>
+  </div>
+
+  <main>
+    <section class="hero section-shell hero-open" id="home">
+      <div class="hero-open-content">
+        <div class="ganesha-invocation">
+          <img class="ganesha-idol ganesha-calligraphy" src="assets/ganesh-gold-motif.png" alt="Lord Ganesha golden calligraphy motif" width="144" height="182" fetchpriority="high">
+          <p class="ganesha-heading" id="heroInvocation">With the blessings of Lord Ganesha</p>
+        </div>
+        <div class="mini-divider"><span>✧</span></div>
+
+        <h1 class="couple-names"><span id="groomName">Gaurav</span><i>&amp;</i><span id="brideName">Rutuja</span></h1>
+        <p class="hero-subtitle" id="heroHeadline">Two hearts, one beautiful beginning</p>
+        <div class="hero-date"><span class="date-line"></span><span id="weddingDateLabel">2 January 2027 · Shegaon</span><span class="date-line"></span></div>
+        <p class="hero-copy" id="welcomeMessage">With love and warmth, we invite you to join us as Gaurav &amp; Rutuja celebrate their wedding and the beginning of their forever.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#celebrations">EXPLORE THE INVITATION <span>↓</span></a>
+        </div>
+        <div class="hero-footer">A CELEBRATION OF LOVE</div>
+      </div>
+      <div class="hero-bottom-ornament" aria-hidden="true"><span>✿</span><i></i><span>✿</span></div>
+    </section>
+
+        <section class="family-section section-shell" id="family">
+      <div class="section-heading family-heading-block">
+        <h2 id="familyHeading">With the blessings of <em>our<br>families</em></h2>
+        <div class="ornament-divider family-divider"><span>✧</span></div>
+        <p class="section-intro family-subtitle" id="familySubtitle">Rooted in love, grace and enduring values from generations before us.</p>
+      </div>
+      <div class="family-grid" id="familyGrid">
+        <div class="family-column" id="groomFamilyCard">
+          <p class="family-side-label">GROOM'S FAMILY · JAWADE</p>
+          <h3>Gaurav</h3>
+          <div class="family-group">
+            <h4>GRANDPARENTS</h4>
+            <ul>
+              <li>Late Mr. Chaitanyadev Jawade</li>
+              <li>Late Mrs. Champabai Jawade</li>
+            </ul>
+          </div>
+          <div class="family-group">
+            <h4>PARENTS</h4>
+            <ul>
+              <li>Mr. Manoj Jawade</li>
+              <li>Mrs. Meenakshi Jawade</li>
+            </ul>
+          </div>
+          <div class="family-group">
+            <h4>SIBLINGS</h4>
+            <ul>
+              <li>Mr. Vijay Chandrakant Karanje</li>
+              <li>Mrs. Shruti Karanje</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="family-column" id="brideFamilyCard">
+          <p class="family-side-label">BRIDE'S FAMILY · DIKHOLKAR</p>
+          <h3>Rutuja</h3>
+          <div class="family-group">
+            <h4>GRANDPARENTS</h4>
+            <ul>
+              <li>Late Mr. Manikrao Dikholkar</li>
+              <li>Late Mrs. Kumudini Dikholkar</li>
+            </ul>
+          </div>
+          <div class="family-group">
+            <h4>PARENTS</h4>
+            <ul>
+              <li>Mr. Narendra Dikholkar</li>
+              <li>Mrs. Aruna Dikholkar</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="events-section section-shell" id="celebrations">
+      <div class="section-heading">
+        <p class="eyebrow">THE WEDDING FESTIVITIES</p>
+        <h2>Join us for the <em>celebrations</em></h2>
+        <div class="ornament-divider"><span>✧</span></div>
+        <p class="section-intro">Five joyful celebrations. One unforgettable beginning for Gaurav &amp; Rutuja.</p>
+      </div>
+      <div class="event-list" id="eventList"></div>
+      <p class="event-footnote">WE CAN'T WAIT TO CELEBRATE WITH YOU</p>
+    </section>
+
+    <section class="venue-section section-shell" id="venue">
+      <div class="section-heading">
+        <p class="eyebrow">COME CELEBRATE WITH US</p>
+        <h2>Find your way <em>to us</em></h2>
+        <div class="ornament-divider"><span>✧</span></div>
+      </div>
+      <div class="venue-card">
+        <div class="venue-seal">⌖</div>
+        <p class="eyebrow">VENUE FOR THE CELEBRATIONS</p>
+        <h3 id="venueName">Deshmukh Mangal Karyalay</h3>
+        <p class="venue-address" id="venueAddress">Shegaon, Maharashtra, India</p>
+        <div class="venue-actions">
+          <a class="button button-outline" id="directionsLink" href="#venue" target="_blank" rel="noopener">GET DIRECTIONS ↗</a>
+        </div>
+      </div>
+      <div class="map-frame" id="mapFrame">
+        <div class="map-placeholder"><span>⌖</span><p>THE MAP WILL APPEAR HERE</p><small>Add your venue address in the invitation details.</small></div>
+      </div>
+    </section>
+
+    <section class="closing-section section-shell">
+      <div class="closing-ornament">✥</div>
+      <p class="eyebrow">WITH LOVE AND BLESSINGS</p>
+      <h2><span id="closingGroom">Gaurav</span> <i>&amp;</i> <span id="closingBride">Rutuja</span></h2>
+      <p class="closing-line">WE LOOK FORWARD TO CELEBRATING WITH YOU</p>
+      <a class="back-top" href="#home">BACK TO THE BEGINNING ↑</a>
+      <div class="closing-foot">MADE WITH LOVE · WEDDING INVITATION</div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>✧</span> A DAY MADE BEAUTIFUL BY YOUR PRESENCE <span>✧</span></footer>
+  <audio id="backgroundMusic" preload="auto" loop aria-hidden="true"></audio>
+  <button class="music-toggle" id="musicButton" type="button" aria-label="Turn wedding background music on" aria-pressed="false" title="Background music"><span class="music-note">♫</span><span class="music-pulse" aria-hidden="true"></span></button>
+  <script src="site-config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

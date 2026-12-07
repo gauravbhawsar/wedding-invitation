@@ -1,0 +1,5 @@
+To enable background music, add an MP3 file you are authorized to use here and name it:
+
+mangal-rang.mp3
+
+The site loads this file automatically from assets/mangal-rang.mp3.
